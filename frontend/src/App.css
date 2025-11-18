@@ -14,7 +14,8 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 15px 50px;
-  background: linear-gradient(90deg, #ff6f61, #ffb347);
+    background: linear-gradient(90deg, #280606, #23211e);
+
   color: #fff;
   position: sticky;
   top: 0;
@@ -45,7 +46,7 @@ footer {
   color: #fff;
   text-align: center;
   padding: 15px;
-  position: sticky;
+  position: fixed;
   bottom: 0;
   width: 100%;
 }
@@ -59,7 +60,7 @@ footer {
 
 /* Hero section */
 .hero {
-  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  background: linear-gradient(to right, #90282b, #3f332f);
   text-align: center;
   padding: 150px 20px;
   color: #fff;
@@ -134,3 +135,13 @@ form {
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
 }
+/* 
+@media only screen and (max-width:768px) {
+nav{
+  display: none;
+}
+.icon{
+  display: block;
+  font-size: 45px;
+}
+} */

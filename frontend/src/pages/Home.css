@@ -1,0 +1,45 @@
+/* --- Hero Section --- */
+.hero-section {
+  position: relative;
+  height: 90vh;
+  background: url("https://images.unsplash.com/photo-1519741497674-611481863552")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* --- Services --- */
+.service-card img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover img {
+  transform: scale(1.05);
+}
+
+/* --- About Section --- */
+.about ul {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* --- CTA Section --- */
+.cta {
+  background: linear-gradient(135deg, #ff4081, #9c27b0);
+}
